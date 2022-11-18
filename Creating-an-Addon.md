@@ -21,7 +21,7 @@ disco-example/
     "id": "disco-example",
     "version": "1.0.0",
     "name": "Disco Example",
-    "description": "Example Disco add-on",
+    "description": "Example Disco addon",
     "custom": {
         "disco": {
             "discs": [],
@@ -29,10 +29,4 @@ disco-example/
         }
     }
 }
-```
-
-## `assets/sounds.json`
-
-```json
-{}
 ```
