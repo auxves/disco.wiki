@@ -1,6 +1,8 @@
-Let's assume that the id of your new disc is `new_disc`. Replace this with your desired id in the following steps.
+Let's assume that your addon is called `disco-example` and the id of your new disc is `new_disc`. Replace these with the actual ones in the following steps.
 
 ## `fabric.mod.json`
+
+> If this file doesn't already exist, create it at the root of the project with these contents
 
 Add the id to the `discs` array as shown below:
 
