@@ -1,5 +1,7 @@
 Let's assume that your addon is called `disco-example` and the id of your new disc is `new_disc`. Replace these with the actual ones in the following steps.
 
+> A full example can be found in the [example branch]
+
 ## Audio
 
 1. Convert your audio to a `.ogg` file with one channel (mono)
@@ -69,3 +71,7 @@ Add the following line to `assets/disco-example/lang/en_us.json`:
 ```
 
 > Make sure to add this to any other languages your addon supports
+
+<!-- Links -->
+
+[example branch]: https://github.com/auxves/disco/tree/example
