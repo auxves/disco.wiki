@@ -4,13 +4,13 @@
 disco-example/
 ├── fabric.mod.json
 ├── assets/
-│  ├── sounds.json
-│  ├── sounds/
-│  ├── lang/
-│  ├── models/
-│  │  └── item/
-│  ├── textures/
-│  │  └── item/
+│  ├── disco-example/
+│  │  ├── sounds/
+│  │  ├── lang/
+│  │  ├── models/
+│  │  │  └── item/
+│  │  ├── textures/
+│  │  │  └── item/
 ```
 
 ## `fabric.mod.json`
