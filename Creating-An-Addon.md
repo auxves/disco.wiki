@@ -1,4 +1,4 @@
-## 1. Create Folder Structure
+## Folder Structure
 
 ```
 disco-example/
@@ -13,7 +13,7 @@ disco-example/
 │  │  └── item/
 ```
 
-## 2. Create `fabric.mod.json`
+## `fabric.mod.json`
 
 ```json
 {
@@ -29,4 +29,10 @@ disco-example/
         }
     }
 }
+```
+
+## `assets/sounds.json`
+
+```json
+{}
 ```
