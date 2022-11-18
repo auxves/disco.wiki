@@ -1,10 +1,15 @@
 Let's assume that your addon is called `disco-example` and the id of your new disc is `new_disc`. Replace these with the actual ones in the following steps.
 
+## Audio
+
+1. Convert your audio to a `.ogg` file with one channel (mono)
+2. Place the file at `assets/disco-example/sounds/new_disc.ogg`
+
 ## `fabric.mod.json`
 
-> If this file doesn't already exist, create it at the root of the project with these contents
+Add the following line to the `fabric.mod.json` file at the root of your project. If this file doesn't already exist, create it with the following contents contents:
 
-Add the id to the `discs` array as shown below:
+> The `duration` is the length of the audio in seconds.
 
 ```diff
 {
@@ -16,18 +21,12 @@ Add the id to the `discs` array as shown below:
     "custom": {
         "disco": {
             "discs": [
-+               "new_disc"
-            ],
-            "tables": []
++               { "id": "new_disc", "duration": 123 }
+            ]
         }
     }
 }
 ```
-
-## Audio
-
-1. Convert your audio to a `.ogg` file with one channel (mono)
-2. Place the file at `assets/disco-example/sounds/new_disc.ogg`
 
 ## `sounds.json`
 
