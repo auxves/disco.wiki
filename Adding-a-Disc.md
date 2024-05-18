@@ -1,6 +1,6 @@
 Let's assume that your addon is called `disco-example` and the id of your new disc is `new_disc`. Replace these with the actual ones in the following steps.
 
-> A full example can be found in the [example branch]
+> A full example can be found in the [example] directory.
 
 ## Audio
 
@@ -111,4 +111,4 @@ Manifest-Version: 1.0
 
 <!-- Links -->
 
-[example branch]: https://github.com/auxves/disco/tree/main/example
+[example]: https://github.com/auxves/disco/tree/main/example
