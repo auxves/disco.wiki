@@ -45,7 +45,7 @@ Add the following lines to `assets/disco-example/sounds.json`:
 
 ## Texture
 
-Place your 16x16 sprite at `assets/disco-example/textures/item/new_disc.png`
+Place your sprite at `assets/disco-example/textures/item/new_disc.png`. It can be 16x16, but any size will work.
 
 ## Model
 
