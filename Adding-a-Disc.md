@@ -13,7 +13,7 @@ Add the following line to the `fabric.mod.json` file at the root of your project
 
 > The `duration` is the length of the audio in seconds.
 
-```diff
+```json diff
 {
     "schemaVersion": 1,
     "id": "disco-example",
@@ -34,7 +34,7 @@ Add the following line to the `fabric.mod.json` file at the root of your project
 
 Add the following lines to `assets/disco-example/sounds.json`:
 
-```diff
+```json diff
 {
 +   "new_disc": {
 +       "category": "record",
@@ -51,7 +51,7 @@ Place your 16x16 sprite at `assets/disco-example/textures/item/new_disc.png`
 
 Create `assets/disco-example/models/item/new_disc.json` with the following contents:
 
-```json
+```json diff
 {
     "parent": "item/generated",
     "textures": {
@@ -64,7 +64,7 @@ Create `assets/disco-example/models/item/new_disc.json` with the following conte
 
 Add the following line to `assets/disco-example/lang/en_us.json`:
 
-```diff
+```json diff
 {
 +   "item.disco-example.new_disc.desc": "Artist - New Disc"
 }
@@ -72,6 +72,43 @@ Add the following line to `assets/disco-example/lang/en_us.json`:
 
 > Make sure to add this to any other languages your addon supports
 
+## Tags
+
+Add an entry like shown `data/disco-example/tags/items/discs.json`:
+
+```json diff
+{
+    "values": [
++       { "id": "disco-example:new_disc", "required": false }
+    ]
+}
+```
+
+And finally, ensure that `data/minecraft/tags/items/music_discs.json` has the following contents:
+
+```json diff
+{
+    "values": [
+        { "id": "#disco-example:discs", "required": false }
+    ]
+}
+```
+
+## Packaging
+
+The last step is to compress these files and directories into a `.jar` file. You can use the following command to do so:
+
+```sh
+cd /path/to/addon/root
+jar cvf disco-example.jar .
+```
+
+If you compress it another way, make sure that you create a `META-INF/MANIFEST.MF` beforehand with at least the following contents:
+
+```
+Manifest-Version: 1.0
+```
+
 <!-- Links -->
 
-[example branch]: https://github.com/auxves/disco/tree/example
+[example branch]: https://github.com/auxves/disco/tree/main/example
